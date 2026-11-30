@@ -1,8 +1,6 @@
 #include "whatever.hpp"
 #include <iostream>
 
-template<typename T>
-
 int main(void)
 {
 	int a = 2;
